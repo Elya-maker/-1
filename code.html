@@ -1,0 +1,322 @@
+<!DOCTYPE html><html class="scroll-smooth" lang="ru"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>TRUFEL | Искусство Кондитерского Мастерства</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&amp;family=Plus+Jakarta+Sans:wght@400;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@100..900&amp;family=Plus+Jakarta+Sans:wght@100..900&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-primary": "#ffffff",
+                    "on-primary-fixed-variant": "#574335",
+                    "primary-fixed": "#fbddca",
+                    "tertiary": "#1b1a16",
+                    "tertiary-fixed-dim": "#c9c6bf",
+                    "error": "#ba1a1a",
+                    "tertiary-container": "#302f2a",
+                    "on-secondary-fixed": "#241a00",
+                    "inverse-on-surface": "#f2f1ee",
+                    "on-secondary": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "on-secondary-fixed-variant": "#574500",
+                    "on-error": "#ffffff",
+                    "secondary-container": "#fed65b",
+                    "surface-tint": "#705a4c",
+                    "primary-fixed-dim": "#dec1af",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-dim": "#dbdad7",
+                    "on-secondary-container": "#745c00",
+                    "on-error-container": "#93000a",
+                    "tertiary-fixed": "#e6e2da",
+                    "surface-container-high": "#e9e8e5",
+                    "on-surface-variant": "#4f453f",
+                    "secondary": "#735c00",
+                    "on-tertiary": "#ffffff",
+                    "surface-bright": "#faf9f6",
+                    "on-primary-fixed": "#28180d",
+                    "outline": "#81756e",
+                    "inverse-surface": "#2f312f",
+                    "background": "#faf9f6",
+                    "secondary-fixed": "#ffe088",
+                    "on-tertiary-fixed-variant": "#484741",
+                    "primary-container": "#3d2b1f",
+                    "secondary-fixed-dim": "#e9c349",
+                    "primary": "#26170c",
+                    "surface-container": "#efeeeb",
+                    "surface": "#faf9f6",
+                    "on-surface": "#1a1c1a",
+                    "on-tertiary-fixed": "#1c1c17",
+                    "on-tertiary-container": "#999690",
+                    "surface-variant": "#e3e2e0",
+                    "on-background": "#1a1c1a",
+                    "inverse-primary": "#dec1af",
+                    "outline-variant": "#d2c4bc",
+                    "surface-container-low": "#f4f3f1",
+                    "on-primary-container": "#ac9181",
+                    "surface-container-highest": "#e3e2e0"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "margin-mobile": "20px",
+                    "section-padding": "80px",
+                    "container-max": "1200px",
+                    "gutter": "24px",
+                    "unit": "8px"
+            },
+            "fontFamily": {
+                    "body-lg": ["Plus Jakarta Sans"],
+                    "display-lg": ["Playfair Display"],
+                    "headline-md": ["Playfair Display"],
+                    "headline-sm": ["Playfair Display"],
+                    "body-md": ["Plus Jakarta Sans"],
+                    "display-lg-mobile": ["Playfair Display"],
+                    "label-caps": ["Plus Jakarta Sans"]
+            },
+            "fontSize": {
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "display-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "headline-sm": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "display-lg-mobile": ["36px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "label-caps": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .art-deco-border {
+            border: 1px solid #d2c4bc;
+            position: relative;
+        }
+        .art-deco-border::before {
+            content: '';
+            position: absolute;
+            top: 4px;
+            left: 4px;
+            right: 4px;
+            bottom: 4px;
+            border: 1px solid #d2c4bc;
+            opacity: 0.3;
+            pointer-events: none;
+        }
+        .nav-blur {
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 bg-surface/80 dark:bg-surface-container-high/80 backdrop-blur-md border-b border-outline-variant/30">
+<div class="flex justify-between items-center px-margin-mobile md:px-section-padding py-4 max-w-container-max mx-auto">
+<div class="flex items-center gap-4">
+<img alt="TRUFEL Logo" class="h-10 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC0F2KvNZllVzb-aIsF4vC-MRZ9I20Y0b7IRpINAgrFLetq7D_qrDFIiNhhJ4kV6jhCsZHUaSmpylOC1F-fC3_4ySecOLx1N_MQwpmMUZsmR1SC9ZYMYld2mIeB99iHz95qI4fWyP2O6AhGmeZBdd7-dqR7I9UojLeKbxzJKFN8bf_Sp2YzBe5brw5TYDm_D0dy6UZ5_UfzW-_X7bG1-2CRIAPm6LkqGpEt51P3gkmqd7Gwvr3-zenRV86WO-oU1NHI3Htpx3C4DS0">
+<span class="font-display-lg text-display-lg-mobile md:text-display-lg text-primary dark:text-primary-fixed tracking-tight">TRUFEL</span>
+</div>
+<nav class="hidden md:flex gap-8 items-center">
+<a class="font-headline-sm text-headline-sm md:font-body-md md:text-body-md uppercase tracking-widest text-on-surface-variant hover:text-secondary transition-colors duration-300" href="#about">Our Story</a>
+<a class="font-headline-sm text-headline-sm md:font-body-md md:text-body-md uppercase tracking-widest text-on-surface-variant hover:text-secondary transition-colors duration-300" href="#menu">Menu</a>
+<a class="font-headline-sm text-headline-sm md:font-body-md md:text-body-md uppercase tracking-widest text-on-surface-variant hover:text-secondary transition-colors duration-300" href="#visit">Contact</a>
+</nav>
+<a class="hidden md:block bg-primary text-on-primary px-8 py-3 font-label-caps uppercase tracking-widest transition-all duration-300 hover:bg-secondary active:scale-95" href="https://wa.me/77760360334">
+                Book Table
+            </a>
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</header>
+<!-- Hero Section -->
+<section class="relative min-h-screen flex items-center pt-20">
+<div class="absolute inset-0 z-0 overflow-hidden transition-all duration-1000 opacity-100 translate-y-0">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-1000 hover:scale-105" data-alt="A luxurious interior of Trufel Cafe in Kostanay featuring high arched windows, warm golden wall sconces casting soft light, and elegant velvet chairs in deep navy blue. The flooring is a sophisticated terrazzo pattern, and a wooden textured bar counter stands under warm pendant lights. The atmosphere is quiet, opulent, and evokes a modern Art Deco aesthetic." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCITKR0UMxUfnx2fKOrlHUC4RDPFOO84FmEJYvkr6uObWmQ-b_ketERQXrcLe8BUU1zfsJFUrDU_lGwrLwJ0uIPv0o8ZQwEW8BCTMVTr1SpS1wi6MZg-cdY-UZkzkrBsc3til6UCoj9n5Uvl_bp-mz4rJOL5Nte8JAJNkTiBkO8j1dZ_rC1wTVconasEI-0mcjs-AyQ1S1oM3qzYs-8Xc93-po8X4Gd0Hb9qGJADfFy_W7k9VlTv031HQXQ06Q9BERw3fq99BtDYjM')"></div>
+<div class="absolute inset-0 bg-primary/20 backdrop-brightness-75"></div>
+</div>
+<div class="relative z-10 max-w-container-max mx-auto px-margin-mobile w-full text-center md:text-left transition-all duration-1000 opacity-100 translate-y-0">
+<div class="max-w-2xl bg-surface/10 backdrop-blur-sm p-8 md:p-12 border-l-4 border-secondary">
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg text-white mb-6">
+                    Trufel — Искусство Кондитерского Мастерства
+                </h1>
+<p class="font-body-lg text-body-lg text-primary-fixed mb-10 opacity-90">
+                    Премиальное кафе и кондитерская в самом сердце Костаная, где каждый десерт — это шедевр ручной работы.
+                </p>
+<a class="inline-block bg-secondary text-on-secondary-fixed font-label-caps px-12 py-5 uppercase tracking-[0.2em] transition-all hover:bg-on-secondary hover:text-secondary border border-secondary" href="https://wa.me/77760360334">
+                    Забронировать стол
+                </a>
+</div>
+</div>
+<!-- Scroll Indicator -->
+<div class="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 opacity-60 transition-all duration-1000 opacity-100 translate-y-0">
+<span class="font-label-caps text-white text-[10px] uppercase tracking-widest">Discover</span>
+<div class="w-[1px] h-12 bg-gradient-to-b from-white to-transparent"></div>
+</div>
+</section>
+<!-- About Section -->
+<section class="py-section-padding bg-surface" id="about">
+<div class="max-w-container-max mx-auto px-margin-mobile grid md:grid-cols-2 gap-16 items-center transition-all duration-1000 opacity-100 translate-y-0">
+<div class="order-2 md:order-1 relative p-4 art-deco-border">
+<img alt="Artisanal Dessert" class="w-full h-[600px] object-cover" data-alt="A close-up shot of an artisanal mousse cake at Trufel. The cake is dome-shaped with a vibrant purple and orange mirror glaze, topped with a delicate chocolate garnish and a small edible flower. One slice has been removed to reveal the intricate layers of creamy mousse and a bright citrus center, resting on a minimalist ceramic plate. Professional food photography with soft natural lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAMzsIZM51MHuTSItLh1T-L-OtccsCRfbfnugYBJaQMYVoMxnq5U-mwgRTMBeeppazWFaUZZ5Z2v44os0R14PHVdUzF9xm3Dt-92r9NpiBTQeiRkSq8pVlmypxlQcxnlazxlvAG5YhEVOkZXzirCTRNFZtNM7ETrFkj7MTl6LdRJrfhSUfM0Ouc_xYLYUeM9zP0v1Mb5unxlX4ryB-nHva6hohARlqKY0PGIp2PneBNRquTfSFNiUKh-ee1WFo3N9q41_GZ_pjTbL0">
+</div>
+<div class="order-1 md:order-2 space-y-8">
+<div class="inline-block">
+<span class="font-label-caps text-secondary uppercase tracking-[0.3em]">Наследие и Мастерство</span>
+<div class="h-[1px] w-full bg-secondary mt-2"></div>
+</div>
+<h2 class="font-display-lg text-display-lg-mobile md:text-headline-md text-primary">
+                    Вкус в Каждой Детали
+                </h2>
+<div class="space-y-6 text-on-surface-variant font-body-lg">
+<p class="">
+                        В TRUFEL мы возвели кондитерское дело в ранг высокого искусства. Наша философия основана на бескомпромиссном качестве ингредиентов и эстетическом совершенстве.
+                    </p>
+<p class="">
+                        Каждый наш десерт создается вручную с использованием лучшего бельгийского шоколада, натуральных фруктовых пюре и отборных сливок. Наши муссовые торты — это гармония текстур и тонкая игра вкусовых нюансов.
+                    </p>
+<p class="text-secondary font-semibold">Завтраки весь день — наслаждайтесь любимыми блюдами в любое время.</p></div>
+<div class="grid grid-cols-2 gap-8 pt-8 border-t border-outline-variant/30">
+<div>
+<span class="block font-headline-sm text-secondary mb-1">100%</span>
+<span class="font-label-caps text-[10px] uppercase opacity-70">Натуральные ингредиенты</span>
+</div>
+<div>
+<span class="block font-headline-sm text-secondary mb-1">Handmade</span>
+<span class="font-label-caps text-[10px] uppercase opacity-70">Ручная работа</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Menu Section (Bento Inspired) -->
+<section class="py-section-padding bg-surface-container-low" id="menu">
+<div class="max-w-container-max mx-auto px-margin-mobile transition-all duration-1000 opacity-100 translate-y-0">
+<div class="text-center mb-16 space-y-4">
+<h2 class="font-display-lg text-display-lg-mobile md:text-headline-md text-primary">Наше Меню</h2>
+<p class="font-body-lg text-on-surface-variant max-w-xl mx-auto">
+                    Ознакомьтесь с актуальным меню и эксклюзивными новинками в нашем Instagram профиле.
+                </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Menu Card 1 -->
+<div class="group relative overflow-hidden h-[400px] bg-primary">
+<img class="absolute inset-0 w-full h-full object-cover opacity-60 transition-transform duration-700 group-hover:scale-110" data-alt="A top-down view of a spread of various artisanal pastries and cakes from Trufel Cafe. The image shows a curated selection of colorful mousse cakes, delicate tartlets, and handmade chocolates on marble surfaces. The lighting is editorial and warm, highlighting the smooth textures and vibrant colors of the desserts." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAjzwCKRHPx_WwftF5z7LrDNGX7Swr5nCKnEgBqBTlP2Ylbe7kb552jZnrAUwfG_QtNRJ4fD6sJiCOC2SS-oIvGKCPKJ7pAaXKydDuAQ5oDGB1FX18tsWKU1PxtZhWjkH81vSr3W6wQ-oRo_CiucLy88abSbw-62jSFhuxJ3c_fmR3-4s9PajPd7WZiCZZeUp72iFrW0M1AcfVJAdpmTvfmfLtvrjEAvrrbS8aR-OWknFvYTW43myacsWcTcfUG7_EwRpT7RTu_qto">
+<div class="absolute inset-0 bg-gradient-to-t from-primary via-transparent to-transparent"></div>
+<div class="absolute bottom-0 p-8">
+<h3 class="font-headline-sm text-white mb-2">Авторские десерты</h3>
+<p class="text-primary-fixed/80 text-sm">Уникальные сочетания вкусов</p>
+</div>
+</div>
+<!-- Instagram Callout -->
+<div class="bg-primary-container p-10 flex flex-col justify-center items-center text-center space-y-8 border border-secondary/20">
+<span class="material-symbols-outlined text-secondary text-5xl">insert_chart</span>
+<h3 class="font-headline-sm text-on-primary-container">Следите за обновлениями</h3>
+<p class="text-on-primary-container/70">Ежедневно делимся моментами вдохновения и новыми вкусами.</p>
+<a class="inline-flex items-center gap-2 font-label-caps text-secondary uppercase tracking-widest border-b border-secondary pb-1 hover:text-on-secondary-container hover:border-on-secondary-container transition-all" href="https://www.instagram.com/trufel.kst">
+                        Посмотреть в Instagram
+                    </a>
+</div>
+<!-- Menu Card 2 -->
+<div class="group relative overflow-hidden h-[400px] bg-primary">
+<img class="absolute inset-0 w-full h-full object-cover opacity-60 transition-transform duration-700 group-hover:scale-110" data-alt="A sophisticated coffee preparation at Trufel Cafe. A barista is pouring latte art into a white ceramic cup. Beside the cup is a small, elegant chocolate truffle on a gold-rimmed saucer. The background is softly blurred, showing the warm, golden-lit bar area and arched windows." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDgLsGZ1ZD2RScZagFC-JGOEZzARfkPad1JIeA8tW8fy9X_8J-9fApJ2bv40xvYYe3dTOqQRVDR7p-RfMQJb2E5FRxSqLyA2TI_XiWgCieCibSOmITXFMiDSqZEmOK7K-IztlVOVXuCAqWMC5fL1gUZGzVHDIYe-EzL8DLG9NN3rcR-BCSAe5DjNatWcj5F5I_LLi0uyB4u41VIP-Z3cp12eVKJf4TRmShWnVQLij3cQGPvxXf4IsRifVyE8O_XiXH1IIg1WXMBNig">
+<div class="absolute inset-0 bg-gradient-to-t from-primary via-transparent to-transparent"></div>
+<div class="absolute bottom-0 p-8">
+<h3 class="font-headline-sm text-white mb-2">Кофейная карта</h3>
+<p class="text-primary-fixed/80 text-sm">Отборная арабика свежей обжарки</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Visit Us Section -->
+<section class="py-section-padding bg-surface-bright" id="visit">
+<div class="max-w-container-max mx-auto px-margin-mobile transition-all duration-1000 opacity-100 translate-y-0">
+<div class="bg-white p-8 md:p-20 shadow-xl shadow-primary/5 flex flex-col md:flex-row gap-16 border border-outline-variant/20">
+<div class="flex-1 space-y-10">
+<h2 class="font-display-lg text-display-lg-mobile md:text-headline-md text-primary">Ждем вас в гости</h2>
+<div class="space-y-8">
+<div class="flex gap-6 items-start">
+<span class="material-symbols-outlined text-secondary">location_on</span>
+<div>
+<span class="block font-label-caps text-[10px] uppercase opacity-60 mb-1">Адрес</span>
+<p class="font-body-lg text-primary">Костанай, ул. Гашека, 5/1 (ЖК Riviera)</p>
+</div>
+</div>
+<div class="flex gap-6 items-start">
+<span class="material-symbols-outlined text-secondary">schedule</span>
+<div>
+<span class="block font-label-caps text-[10px] uppercase opacity-60 mb-1">Часы работы</span>
+<p class="font-body-lg text-primary">Ежедневно: 08:00 — 23:00</p>
+</div>
+</div>
+</div>
+<a class="inline-flex items-center justify-center w-full md:w-auto bg-primary text-on-primary font-label-caps px-12 py-5 uppercase tracking-[0.2em] transition-all hover:bg-secondary" href="https://2gis.kz/kostanay">
+                        Открыть в 2GIS
+                    </a>
+</div>
+<div class="flex-1 min-h-[400px] bg-surface-container overflow-hidden art-deco-border relative">
+<img class="w-full h-full object-cover grayscale brightness-90 hover:grayscale-0 transition-all duration-1000" data-alt="A stylized map visualization of Kostanay city, highlighting the new location of Trufel Cafe at Gashka 5/1 (Riviera). The map is designed in a minimalist architectural style with gold and dark brown tones." data-location="Kostanay" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDeOjclmtwk8EiszZlwJ1xjuPGrHbs83sA9JWzeEPdp6QBVRqhfO4yDh4sI2bsEs5MIoC9mOc848UnfTkQlViTzx10xCUYti6vm-i8NX8_y1LKgCVk5P4_OKLUxIbrA8RGEqHLHmQeIIzUCTRuJrg5fitkPakMMZKY8pE8GrQjMjjepVDGLlhpz49Y453rBHGOACJGs-Gct-ugSfPa1rlU0gxuWLVGFkUhgDYLNQncbqQ6wBh-OXQkwyTlCuEOgq-WRoROZyYBZ_l0">
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-tertiary dark:bg-surface-container-lowest border-t border-outline/20 w-full py-section-padding">
+<div class="flex flex-col md:flex-row justify-between items-center gap-unit px-margin-mobile max-w-container-max mx-auto">
+<div class="text-center md:text-left space-y-4">
+<span class="font-display-lg text-headline-md text-on-tertiary block">TRUFEL</span>
+<p class="font-body-md text-body-md text-tertiary-fixed-dim max-w-xs">
+                    Создаем воспоминания через вкус и эстетику.
+                </p>
+</div>
+<nav class="flex gap-8 my-8 md:my-0">
+<a class="text-tertiary-fixed-dim hover:text-on-primary-fixed transition-all font-body-md text-body-md" href="https://www.instagram.com/trufel.kst">Instagram</a>
+<a class="text-tertiary-fixed-dim hover:text-on-primary-fixed transition-all font-body-md text-body-md" href="#">2GIS</a>
+<a class="text-tertiary-fixed-dim hover:text-on-primary-fixed transition-all font-body-md text-body-md" href="#">WhatsApp</a>
+<a class="text-tertiary-fixed-dim hover:text-on-primary-fixed transition-all font-body-md text-body-md" href="#">Privacy Policy</a>
+</nav>
+<div class="text-center md:text-right">
+<p class="font-body-md text-body-md text-tertiary-fixed-dim uppercase tracking-widest text-[10px]">
+                    © 2024 TRUFEL CAFÉ KOSTANAY. ARTISANAL CRAFT.
+                </p>
+</div>
+</div>
+</footer>
+<script>
+        // Simple reveal on scroll
+        document.addEventListener('DOMContentLoaded', () => {
+            const observerOptions = {
+                threshold: 0.1
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('opacity-100', 'translate-y-0');
+                        entry.target.classList.remove('opacity-0', 'translate-y-10');
+                    }
+                });
+            }, observerOptions);
+
+            document.querySelectorAll('section > div').forEach(section => {
+                section.classList.add('transition-all', 'duration-1000', 'opacity-0', 'translate-y-10');
+                observer.observe(section);
+            });
+        });
+    </script>
+
+
+</body></html>
